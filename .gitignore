@@ -1,0 +1,29 @@
+# Maven build
+/target/
+
+# IntelliJ IDEA
+.idea/
+/*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment & credentials
+*.env
+application-*.yml
+application-*.properties
+
